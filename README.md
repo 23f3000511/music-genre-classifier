@@ -1,4 +1,5 @@
-# Overview
-## Competition Overview: Messy Mashup
-The Messy Mashup competition focuses on robust music genre classification under realistic and noisy mixing conditions. Participants are provided with a curated training dataset consisting of songs from 10 distinct music genres, where each song is instrument-separated into four stems: drums.wav, vocals.wav, bass.wav, and others.wav. In addition, a separate dataset containing random noise sounds is supplied.
-The core challenge lies in generalization. Instead of clean, original tracks, the test data is composed of mashups created by mixing instrument stems from different songs belonging to the same genre. To ensure musical coherence during mixing, some instrument tracks may undergo tempo adjustments so that all stems are rhythmically synchronized before being combined. To further increase complexity and simulate real-world audio conditions, random noise samples are added to these mashups at varying intensities and positions.
+## Project Title: Jan 2026 DLGenAI Project - Messy Mashup
+## Name: Ishant Kumar
+## Roll ID: 23f2001685
+## Student ID: 23f2001685@ds.study.iitm.ac.in
+
